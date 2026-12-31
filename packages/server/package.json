@@ -125,7 +125,7 @@
     "@types/ws": "8.18.2",
     "@vitest/coverage-v8": "4.1.12",
     "aws-sdk-client-mock": "4.1.0",
-    "mailparser": "3.15.2",
+    "mailparser": "3.15.17",
     "openapi3-ts": "4.6.2",
     "set-cookie-parser": "4.0.0",
     "supertest": "7.3.2",
